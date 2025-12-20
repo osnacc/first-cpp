@@ -1,0 +1,23 @@
+#include <stdio.h>
+
+
+int main() {
+
+int arr [10];
+printf("Mutqagrir tveri qanak@ (max 10)");
+int n;
+scanf("%d", &n);
+printf("Enter numbers: ");
+	for (int i = 0;i < n;++i){
+		scanf("%d", &arr[i]);
+	}
+int min = arr[0];
+int max  = arr[0];
+
+	for (int i = 1;i < n;++i){
+		if (min > arr[i]){ min = arr[i]; }
+		if (max < arr[i]){ max = arr[i]; }
+	}
+printf("min + max = %d", min + max);
+
+}
